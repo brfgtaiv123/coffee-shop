@@ -1,0 +1,29 @@
+:root { --brown:#4a2c20; --orange:#ffa94d; --cream:#fff6ea; --line:#eadac6; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--cream); color:var(--brown); font-family:'Segoe UI',sans-serif; line-height:1.5; }
+.demo { background:var(--orange); text-align:center; padding:4px 16px; font-size:13px; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; background:var(--brown); padding:14px max(16px, calc((100% - 860px)/2)); }
+header a { color:#fff; text-decoration:none; }
+.logo { font-size:22px; font-weight:bold; }
+nav { display:flex; gap:18px; align-items:center; }
+#count { background:var(--orange); color:var(--brown); border-radius:99px; padding:1px 9px; font-weight:bold; }
+main { max-width:892px; margin:auto; padding:24px 16px 60px; }
+.hero { text-align:center; background:#ffe1bd; border-radius:28px; padding:40px 16px; }
+.hero h1 { font-size:clamp(30px,7vw,52px); line-height:1.3; margin:0; }
+.cup { font-size:90px; }
+.grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); }
+.card { background:#fff; border:2px solid var(--line); border-radius:20px; padding:20px; text-align:center; }
+.card h2 { margin:6px 0 0; }
+.icon { font-size:60px; }
+button { font:inherit; cursor:pointer; }
+.button { display:inline-block; background:var(--brown); color:#fff; border:0; border-radius:12px; padding:11px 24px; text-decoration:none; font-weight:bold; }
+.button:hover { background:#6d4332; }
+:focus-visible { outline:3px solid #d9480f; outline-offset:2px; }
+#message { font-weight:bold; text-align:center; }
+.row { display:flex; align-items:center; gap:10px; background:#fff; border-radius:12px; padding:12px; margin-bottom:10px; }
+.row .name { flex:1; }
+.row button { width:34px; height:34px; border:2px solid var(--line); border-radius:8px; background:#fff; color:var(--brown); }
+.price { min-width:55px; text-align:right; font-weight:bold; }
+#order { margin-top:20px; display:grid; gap:10px; max-width:360px; }
+#order[hidden] { display:none; }
+input { padding:12px; border:2px solid var(--line); border-radius:12px; font:inherit; }

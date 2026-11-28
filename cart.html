@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ตะกร้า | ร้านกาแฟจำลอง</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo">เว็บจำลองเพื่อการฝึก ไม่มีการจ่ายเงินหรือส่งสินค้าจริง</div>
+  <header>
+    <a class="logo" href="index.html">☕ กาแฟคาเฟ่</a>
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="menu.html">เมนู</a>
+      <a href="cart.html">ตะกร้า <span id="count">0</span></a>
+    </nav>
+  </header>
+  <main>
+    <h1>ตะกร้าของคุณ</h1>
+    <div id="cart"></div>
+    <form id="order" hidden>
+      <label for="nickname">ชื่อเล่นสำหรับเรียกคิว</label>
+      <input id="nickname" maxlength="30" required>
+      <button class="button">สั่งซื้อ (จำลอง)</button>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
